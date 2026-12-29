@@ -6,6 +6,8 @@ Use **Codex Dev** in Magpie Library to choose MCP servers for T3 Code's isolated
 
 First configure your T3 Code Codex provider to use `~/.t3/codex` and start it once. The directory must exist and be separate from `~/.codex`. This plugin leaves the home path, sign-in, sessions and model routing to your existing setup.
 
+Run Magpie from a shell that uses your regular Codex home. A T3 session may export `CODEX_HOME=~/.t3/codex`, which makes Magpie treat the two targets as one. If your regular home is `~/.codex`, prefix Magpie commands in that session with `env -u CODEX_HOME`.
+
 ```sh
 magpie plugin add github:chansyawn/magpie-agent-codex-dev
 ```
