@@ -1,0 +1,10 @@
+{
+  "name": "magpie-agent-codex-dev",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Manage MCP servers for T3 Code's isolated Codex home in Magpie Library.",
+  "type": "module",
+  "magpie": {
+    "agent": "./agent.js"
+  }
+}
